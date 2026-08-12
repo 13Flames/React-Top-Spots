@@ -1,1 +1,105 @@
-/* Add your custom css here */
+:root {
+  --ocean-deep: #0a4c6a;
+  --ocean: #1a7ca8;
+  --ocean-light: #4fb3d9;
+  --sand: #f7ecd9;
+  --sand-dark: #e8d5b5;
+  --coral: #ff6b5b;
+  --coral-dark: #e5503f;
+  --ink: #16333f;
+  --shadow: rgba(10, 76, 106, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(180deg, var(--ocean-deep) 0%, var(--ocean) 260px, var(--sand) 260px, var(--sand) 100%);
+  background-attachment: fixed;
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.container > h1 {
+  color: #ffffff;
+  text-align: center;
+  font-size: 2.75rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.5rem;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.container > p {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  margin: 0 0 2.5rem;
+}
+
+.topspots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background: #ffffff;
+  border: none;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 8px 24px var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-top: 4px solid var(--ocean-light);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px var(--shadow);
+}
+
+.card h4 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ocean-deep);
+}
+
+.card p {
+  margin: 0;
+  flex-grow: 1;
+  color: #45585f;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.card .btn-primary {
+  align-self: flex-start;
+  background-color: var(--coral);
+  border-color: var(--coral);
+  color: #fff;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.card .btn-primary:hover,
+.card .btn-primary:focus {
+  background-color: var(--coral-dark);
+  border-color: var(--coral-dark);
+  transform: translateY(-1px);
+}

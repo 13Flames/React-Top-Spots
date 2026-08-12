@@ -2,9 +2,13 @@ import TopSpot from "./TopSpot";
 
 const TopSpots = ({ spots }) => {
     return (
-        <>
-            {/* Add your component here */}
-        </>
+        <div data-testid="topspots" className="topspots">
+            {
+                spots.map((topspot) => (
+                    <TopSpot key={topspot.id} spot={topspot} />
+                ))
+            }
+        </div>
     );
 };
 
